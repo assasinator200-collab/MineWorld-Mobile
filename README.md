@@ -1,18 +1,25 @@
 # MineWorld Mobile
 
-MineWorld для Android: строительство, выживание и совместная игра с сенсорным управлением.
+**Alpha 14 — Echoes of the Wild** · Android ARM64 · протокол 23
 
-**[Скачать MineWorld-Alpha13.apk](https://github.com/assasinator200-collab/MineWorld-Mobile/releases/download/v13/MineWorld-Alpha13.apk)** · [Описание релиза](https://github.com/assasinator200-collab/MineWorld-Mobile/releases/tag/v13) · [Все версии](https://github.com/assasinator200-collab/MineWorld-Mobile/releases)
+[**Скачать MineWorld-Alpha14.apk**](https://github.com/assasinator200-collab/MineWorld-Mobile/releases/download/v14/MineWorld-Alpha14.apk) · [Обновление Alpha 14](https://github.com/assasinator200-collab/MineWorld-Mobile/releases/tag/v14) · [Справочник игры](https://github.com/assasinator200-collab/MineWorld/blob/main/ALPHA_14.md) · [Все версии](https://github.com/assasinator200-collab/MineWorld-Mobile/releases)
 
-## Alpha 13 — Craft & Create
-
-Блочная песочница с выживанием, строительством и совместной игрой. В Alpha 13 появились мебель и декор, новые блюда и рецепты. Обновлены иконки и текстуры, улучшено отображение инструментов в руках.
-
-На Android доступны джойстик, поворот камеры свайпом, кнопки атаки, использования, крафта и карты. Раскладку и чувствительность можно настроить.
+В мобильной версии MineWorld можно строить, исследовать мир и играть на одном сервере с друзьями на Windows. В Alpha 14 появились кедровый лес, светящиеся пещеры, походная сумка, приручение волка и своя озвучка.
 
 ## Установка
 
-Скачайте APK и откройте его на Android. При запросе разрешите установку из используемого источника. Версия 13.0, код сборки 15. Подпись совпадает с Alpha 12, поэтому обновление можно установить поверх неё.
+1. Сохраните копии важных миров. Скачайте APK и откройте его на Android. Если система запросит разрешение на установку, проверьте, что файл загружен из релиза MineWorld Mobile.
+2. Для обновления Alpha 13 установите APK поверх неё. Подпись сохранена. Версия приложения **14.0**, код сборки **16**.
+3. Задайте ник в игре. Создайте обычный мир с деревьями для новых природных областей или подключитесь к серверу Alpha 14.
+
+## Управление и запись звуков
+
+Перемещайтесь джойстиком, поворачивайте камеру свайпом. В настройках можно изменить чувствительность и расположение кнопок.
+
+- Наведите прицел на моба, блок или выпавший предмет и нажмите **«Звук»**. В инвентаре сначала нажмите «Звук», затем коснитесь предмета.
+- Если под прицелом пусто, откроются действия предмета в руке. С пустой рукой можно изменить звуки игрока и окружения.
+- Нажмите **«Записать»** и разрешите доступ к микрофону для записи. Обрежьте дубль, проверьте громкость и сохраните. Для работы без микрофона выберите **«Из WAV»**.
+- В сети озвучку слышите только вы. Пакеты `.mwvoice` можно экспортировать и передавать вручную.
 
 ## Системные требования
 
@@ -28,12 +35,8 @@ APK предназначен для **ARM64 (arm64-v8a)**. Устройство 
 
 ## Совместная игра
 
-Alpha 13 использует протокол **22** и подключается к серверам Granite 1.8 и Ember 1.8. Для игры с друзьями используйте совместимые версии клиентов и ядра.
-
-## Проекты MineWorld
-
-[Игра для Windows](https://github.com/assasinator200-collab/MineWorld) · [Лаунчер](https://github.com/assasinator200-collab/MineWorld-Launcher) · [Android](https://github.com/assasinator200-collab/MineWorld-Mobile) · [Granite](https://github.com/assasinator200-collab/Granite-Server-Core) · [Ember](https://github.com/assasinator200-collab/Ember-Server-Core)
+[Granite 1.9](https://github.com/assasinator200-collab/Granite-Server-Core/releases/tag/v1.9) и [Ember 1.9](https://github.com/assasinator200-collab/Ember-Server-Core/releases/tag/v1.9) работают с клиентами Alpha 14 для Android и [Windows](https://github.com/assasinator200-collab/MineWorld/releases/tag/v14). Обновите обе стороны до протокола 23. Разместить сервер можно на [EmberHost](https://emberhost.saldecraft.ru/).
 
 ## Обратная связь
 
-[Сообщить об ошибке](https://github.com/assasinator200-collab/MineWorld-Mobile/issues). Укажите версию, платформу и шаги воспроизведения. Если есть журнал или скриншот, приложите его.
+[Сообщить об ошибке](https://github.com/assasinator200-collab/MineWorld-Mobile/issues). Укажите модель устройства, версию Android, номер сборки игры и шаги для повторения ошибки.
