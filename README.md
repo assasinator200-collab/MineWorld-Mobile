@@ -1,16 +1,27 @@
 # MineWorld Mobile
 
-**Alpha 14 — Echoes of the Wild** · Android ARM64 · протокол 23
+**Alpha 15 — Beyond the Horizon** · Android ARM64 · протокол 24
 
-[**Скачать MineWorld-Alpha14.apk**](https://github.com/assasinator200-collab/MineWorld-Mobile/releases/download/v14/MineWorld-Alpha14.apk) · [Обновление Alpha 14](https://github.com/assasinator200-collab/MineWorld-Mobile/releases/tag/v14) · [Справочник игры](https://github.com/assasinator200-collab/MineWorld/blob/main/ALPHA_14.md) · [Все версии](https://github.com/assasinator200-collab/MineWorld-Mobile/releases)
+[**Скачать MineWorld-Alpha15.apk**](https://github.com/assasinator200-collab/MineWorld-Mobile/releases/download/v15/MineWorld-Alpha15.apk) · [Обновление Alpha 15](https://github.com/assasinator200-collab/MineWorld-Mobile/releases/tag/v15) · [Справочник игры](https://github.com/assasinator200-collab/MineWorld/blob/main/ALPHA_15.md) · [Все версии](https://github.com/assasinator200-collab/MineWorld-Mobile/releases)
 
-В мобильной версии MineWorld можно строить, исследовать мир и играть на одном сервере с друзьями на Windows. В Alpha 14 появились кедровый лес, светящиеся пещеры, походная сумка, приручение волка и своя озвучка.
+В мобильной версии MineWorld можно строить, исследовать мир и играть на одном сервере с друзьями на Windows. В Beyond the Horizon спустите лодку на воду, составьте карту пути и отправляйтесь к Хранителю глубин.
 
 ## Установка
 
 1. Сохраните копии важных миров. Скачайте APK и откройте его на Android. Если система запросит разрешение на установку, проверьте, что файл загружен из релиза MineWorld Mobile.
-2. Для обновления Alpha 13 установите APK поверх неё. Подпись сохранена. Версия приложения **14.0**, код сборки **16**.
-3. Задайте ник в игре. Создайте обычный мир с деревьями для новых природных областей или подключитесь к серверу Alpha 14.
+2. Для обновления Alpha 14 установите APK поверх неё. Подпись сохранена. Версия приложения **15.0**, код сборки **17**.
+3. Задайте ник в игре. Создайте обычный мир с деревьями для новых природных областей или подключитесь к серверу Alpha 15.
+
+Существующие миры сохранят прежнюю генерацию. Для исследования заснеженных гор, Багрового леса и туманных болот создайте новый обычный мир. Прежние пакеты озвучки можно использовать и в Alpha 15.
+
+## Что нового в Alpha 15
+
+- Восемь типов построек, 40 блоков и 30 предметов. Путешествуйте на двухместной лодке, пользуйтесь картами и сохраняйте открытия в журнал.
+- Выкуйте сталь из железа, торфа и ледяных осколков. Сделайте инструменты, полный комплект брони и подготовьте снаряжение к спуску в крепость.
+- Знакомьтесь со снежной лисой и горным козлом. Остерегайтесь болотного ползуна, пещерного скорпиона и древнего рыцаря. В святилище вас ждут три фазы боя с Хранителем.
+- Sound Studio 2.0 позволяет менять темп, высоту тона и звучание голоса, сохранять несколько дублей и переносить готовые пакеты.
+
+[Подробные изменения и исправления](https://github.com/assasinator200-collab/MineWorld-Mobile/releases/tag/v15) · [Рецепты и справочник](https://github.com/assasinator200-collab/MineWorld/blob/main/ALPHA_15.md)
 
 ## Управление и запись звуков
 
@@ -33,9 +44,11 @@
 
 APK предназначен для **ARM64 (arm64-v8a)**. Устройство и установленная Android должны поддерживать 64-битные приложения.
 
+Подпись и целостность APK проверены. Установка и работа на физическом телефоне пока не проверялись.
+
 ## Совместная игра
 
-[Granite 1.9](https://github.com/assasinator200-collab/Granite-Server-Core/releases/tag/v1.9) и [Ember 1.9](https://github.com/assasinator200-collab/Ember-Server-Core/releases/tag/v1.9) работают с клиентами Alpha 14 для Android и [Windows](https://github.com/assasinator200-collab/MineWorld/releases/tag/v14). Обновите обе стороны до протокола 23. Разместить сервер можно на [EmberHost](https://emberhost.saldecraft.ru/).
+[Granite 1.10](https://github.com/assasinator200-collab/Granite-Server-Core/releases/tag/v1.10) и [Ember 1.10](https://github.com/assasinator200-collab/Ember-Server-Core/releases/tag/v1.10) работают с клиентами Alpha 15 для Android и [Windows](https://github.com/assasinator200-collab/MineWorld/releases/tag/v15). Обновите обе стороны до протокола 24. Разместить сервер можно на [EmberHost](https://emberhost.saldecraft.ru/).
 
 ## Обратная связь
 
